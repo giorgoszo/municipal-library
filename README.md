@@ -1,2 +1,2 @@
-# municipal-librar
+# municipal-library
 Municipal Library Web Application
